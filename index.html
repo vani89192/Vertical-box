@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vertical Box-CTC Data</title>
+    <style>
+        body{
+            background: #F9F9FA;
+            font-family: Arial, Helvetica, sans-serif;
+        }.vertical-box{
+            width: 500px;
+            min-height: 450px;
+            margin: 60px auto;
+            background: linear-gradient(135deg, #57cffe 0%,#bdd7fb 100%);
+            border-radius: 36px;
+            padding: 36px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            box-shadow: 0 8px 36px rgba(40,120,200,0.13);
+        }
+        .data-block{
+            width: 280px;
+            background: #fff;
+            border-radius: 12px;
+            margin: 14px 0;
+            box-shadow: 0 2px 12px rgba(60,120,180,0.09);
+            text-align: center;
+            padding: 13px 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .main-title{
+            font-size: 2.3em;
+            font-weight: 800;
+            color: #0376d8;
+            margin-bottom: 18px;
+            text-align: center;
+            background: none;
+            box-shadow: none;
+            letter-spacing: 1px;
+        }
+        .big-value{
+            font-size: 1.8em;
+            font-weight: 700;
+            color: #222;
+            margin-bottom: 2px;
+        }
+        .subtitle{
+            font-size: 1em;
+            font-weight: 500;
+            color: #444;
+            margin-bottom: 4px;
+        }
+        .percent{
+            font-size: 1.5em;
+            font-weight: 700;
+            color: #038a29;
+        }
+    </style>
+</head>
+<body>
+    <div class="vertical-box">
+        <div class="main-title">Highest &amp;<br/>Average CTC</div>
+        <div class="data-block">
+        <span class="subtitle">Expected Increase i Salary Potential</span><br/>
+        <span class="Percentage">60%</span>
+    </div>
+    <div class="data-block">
+        <span class="big-value">6.1LPa</span><br/>
+        <span class="subtitle">Average CTC</span>
+    </div>
+    <div class="data-block">
+        <span class="big-value">36LPa</span>
+    </div>
+    </div>
+</body>
+</html>
